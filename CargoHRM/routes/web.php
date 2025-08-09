@@ -13,5 +13,9 @@ Route::middleware(['auth', 'verified'])->group(function () {
     })->name('dashboard');
 });
 
-require __DIR__.'/settings.php';
-require __DIR__.'/auth.php';
+// Example usage of role/permission middleware (provided by spatie/laravel-permission):
+// Route::get('/admin', fn () => 'Admin Area')->middleware(['role:Admin']);
+// Route::get('/settings', fn () => 'Settings')->middleware(['permission:manage settings']);
+
+require __DIR__ . '/settings.php';
+require __DIR__ . '/auth.php';
